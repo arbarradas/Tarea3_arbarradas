@@ -1,0 +1,335 @@
+
+
+tei-opener {
+
+    text-decoration: line-through;
+    display: block;
+    display: inline-block;
+    background-image: url("Micrófono.jpg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    padding: 40px;
+
+    text-align: center;
+ text-shadow: black;
+ text-decoration-line:underline;
+ font-style: italic;
+ font-variant: small-caps;
+ font-size: larger;
+
+ border-color: black;
+ text-align: center;
+ text-decoration: solid;
+ font-size: larger;
+ font-weight: bolder;
+ background-color: aqua;
+ font-size: 22pt;
+ margin-bottom: 5%;
+
+}
+
+body {
+    
+    text-decoration: line-through;
+    border-style:double;
+    display: block;
+    display: inline-block;
+    font-variation-settings:initial;
+    text-decoration:double;
+    word-break: keep-all;
+    word-spacing: 10%;
+    block-size: 10%;
+    word-spacing: 10%;
+    text-wrap;
+    background-color: aquamarine;
+    shape-margin: 20%;
+    background-size: contain;
+}   
+
+tei-closer {
+    text-decoration: line-through;
+    display: block;
+    display: inline block;
+    font-size: small;
+text-decoration-color: bisque;
+
+}
+
+
+
+tei|TEI {
+  display: block;
+  font-family: "Georgia", serif;
+  font-size: 16pt;
+  background-color: aquamarine;
+  margin: 1cm;
+}
+
+tei|div {
+  display: block;
+  margin-left: 50pt;
+  margin-bottom: 18pt;
+  font-weight: bolder;
+  text-decoration-color: beige;
+  text-align: center;
+}
+
+tei|seg {
+  display: inline-block;
+  padding: 0.2rem 0.4rem;
+  margin: 0 0.3rem;
+  background-color: #e6f2ff;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+
+abbr{
+    color: gray;
+}
+expan {
+font-weight: bold;
+}
+
+tei|seg {
+  display:inline-block;
+  padding:0.2rem;
+  background:#e6f2ff;
+}
+    
+.button-modern {
+  background: linear-gradient(135deg, #4cafef, #6a5af9);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+tei-del {
+    text-align: center;
+    color: red;
+
+}
+
+tei-orig {
+   display:inline-block;
+   border-color: black;
+   text-shadow: #e6f2ff;
+   text-decoration: underline;
+}
+
+tei-add {
+text-decoration: underline; 
+color: red;
+display: none;
+}
+
+tei-subst {
+    background-color: none;
+    text-decoration: underline;
+}
+
+tei-abbr {display: none;
+}
+
+tei-lb{
+    border-color: black;
+}
+
+tei-pc {
+    display: none;
+    white-space: pre;
+    color: black;
+    animation: parpadeo 1s infinite;
+}
+
+
+
+
+tei-div {
+     display: block;
+     border-color: black;
+     text-align: center;
+     margin-bottom: 18pt;
+     font-weight: bolder;
+     margin-left: 22pt;
+}
+
+seg {
+  display: inline-block;
+  padding: 0.2rem 0.4rem;
+  margin: 0 0.3rem;
+  background-color: #e6f2ff;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+tei-closer {
+     display: block;
+
+}
+
+tei-signed {
+    font-style: italic;
+    font-family: fantasy;
+    color: crimson;
+}
+
+tei-figdesc {
+   font-style: italic;
+   display: block;
+   text-align: center;
+   font-size: smaller;
+}
+
+tei-graphic {
+   display: block;
+   text-align: center;
+
+}
+
+body {
+    font-size: 16pt;
+
+    margin: 1cm;
+}
+
+tei-opener {
+    display: block;
+}
+
+tei-closer {
+   
+    font-family: 'Courier New', Courier, monospace;
+    font-size: small;
+    color: black;
+}
+
+tei-figure {
+    display: block;
+    text-align: center;
+    position: relative;
+}
+
+tei-figDesc {
+    position: absolute;
+    top: 100%;
+    /* left: 0; */
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 8px;
+    border-radius: 4px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    white-space: nowrap;
+    z-index: 1000;
+}
+
+tei-figure:hover tei-figDesc {
+    opacity: 1;
+    visibility: visible;
+}
+
+tei-figDesc {
+    font-style: italic;
+}
+
+tei-choice {
+    font-size:x-large;
+    text-decoration: underline;
+    position:sticky;
+    background: scroll;
+}
+
+tei-expan {
+    position: relative;
+    text-decoration: solid;
+    font-weight: bold;
+    color: blueviolet;
+}
+
+tei-abbr {
+    align-self: start;
+    top: 20%;
+    left: 30%;
+    background:#e6f2ff;
+    color: white;
+    padding: 8px;
+    border-radius: 4px;
+    opacity: 0;
+    visibility:visible;
+    transition: opacity 0.3s ease;
+    white-space: nowrap;
+    z-index: 1000;
+}
+
+tei-choice {
+    text-shadow: black;
+    font-style: italic;
+
+}
+
+tei-orig {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: rgba(0, 0, 0, 0.8);
+    text-decoration-color: white;
+    padding: 8px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 4px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    white-space: nowrap;
+    z-index: 1000;
+}
+
+tei-pc {
+    display: none;
+    text-decoration-color: beige;
+}
+
+tei-lb::before {
+  position: absolute;
+  left: 0;
+  transform: translateX(-100%); /* moves it completely to the left */
+  content: attr(n);
+  text-decoration-color: white; 
+  font-size: 0.8em;
+  padding-right: 10px; /* adds some space between number and content */
+
+}
+
+tei-del {
+    text-decoration: line-through;
+    color: red;
+}
+
+tei-add {
+    text-decoration: underline;
+    color: white;
+}
+
+tei-l{
+    text-decoration: dotted;
+    font-style: italic;    
+}
+
+tei-seg{
+    text-decoration: solid;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+tei-caesura {
+    font-size: larger;
+    text-decoration-color: white;
+    text-shadow: #e6f2ff;
+    text-align: left;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
